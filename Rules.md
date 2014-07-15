@@ -21,7 +21,9 @@ All lines should be no longer than `MaxLineLength`.
 
 **Example**
 
-`{elvis_style, line_length, [80]}`
+```erlang
+{elvis_style, line_length, [80]}
+```
 
 ### No Tabs
 
@@ -33,7 +35,9 @@ There should be no lines that contains tabs instead of spaces.
 
 **Example**
 
-`{elvis_style, no_tabs, []}`
+```erlang
+{elvis_style, no_tabs, []}
+```
 
 ### Macro Names
 
@@ -45,7 +49,9 @@ Macro names should only contains upper-case alphanumeric characters.
 
 **Example**
 
-`{elvis_style, macro_names, []}`
+```erlang
+{elvis_style, macro_names, []}
+```
 
 ### Macro Module Names
 
@@ -57,7 +63,9 @@ Macros should not be used in dynamic calls, either in the module positions (i.e.
 
 **Example**
 
-`{elvis_style, macro_module_names, []}`
+```erlang
+{elvis_style, macro_module_names, []}
+```
 
 ### Operator Spaces
 
@@ -70,6 +78,8 @@ There should be a space in the position (e.g. `right` or `left`) of the operator
 
 **Example**
 
-`{elvis_style, operator_spaces, [{right, ","}, {right, "++"}, {left, "++"}]}`
+```erlang
+{elvis_style, operator_spaces, [{right, ","}, {right, "++"}, {left, "++"}]}
+```
 
  
