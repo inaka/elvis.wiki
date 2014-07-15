@@ -2,15 +2,11 @@
  
 In this document we present all the rules (implemented and not yet implemented) supported by `elvis`, along with the available configuration options for each one.
 
-- Implemented
-  - Line Length
-  - No Tabs
-  - Macro Names
-  - Macro Module Names
-  - Operator Spaces
-
-- Not Implemented
-  - 
+- Line Length
+- No Tabs
+- Macro Names
+- Macro Module Names
+- Operator Spaces
 
 ## Implemented 
 
@@ -20,8 +16,12 @@ All lines should be no longer than `MaxLineLength`.
 
 **Options**
 
- - `MaxLineLength :: integer().`
-   - Default `80`
+- `MaxLineLength :: integer().`
+  - Default `80`
+
+**Example**
+
+`{elvis_style, line_length, [80]}`
 
 ### No Tabs
 
@@ -31,6 +31,10 @@ There should be no lines that contains tabs instead of spaces.
 
 - None.
 
+**Example**
+
+`{elvis_style, no_tabs, []}`
+
 ### Macro Names
 
 Macro names should only contains upper-case alphanumeric characters.
@@ -39,6 +43,10 @@ Macro names should only contains upper-case alphanumeric characters.
 
 - None.
 
+**Example**
+
+`{elvis_style, macro_names, []}`
+
 ### Macro Module Names
 
 Macros should not be used in dynamic calls, either in the module positions (i.e. `?MODULE:function_name()`) or the function position (i.e. `module_name:?FUNCTION()`).
@@ -46,6 +54,10 @@ Macros should not be used in dynamic calls, either in the module positions (i.e.
 **Options**
 
 - None.
+
+**Example**
+
+`{elvis_style, macro_module_names, []}`
 
 ### Operator Spaces
 
@@ -56,7 +68,8 @@ There should be a space in the position (e.g. `right` or `left`) of the operator
 - `SpaceSpecs :: [{right | left, string()}].`
   - Default `[{right, ","}, {right, "++"}, {left, "++"}]`
 
-## Not Implemented
+**Example**
 
+`{elvis_style, operator_spaces, [{right, ","}, {right, "++"}, {left, "++"}]}`
 
  
