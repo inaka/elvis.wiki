@@ -7,6 +7,7 @@ In this document we present all the rules (implemented and not yet implemented) 
 - Macro Names
 - Macro Module Names
 - Operator Spaces
+- Nesting Level
 
 ## Implemented 
 
@@ -82,4 +83,17 @@ There should be a space in the position (e.g. `right` or `left`) of the operator
 {elvis_style, operator_spaces, [{right, ","}, {right, "++"}, {left, "++"}]}
 ```
 
- 
+### Nesting Level
+
+There shouldn't be any nested expressions that exceed the limit specified in the configuration.
+
+**Options**
+
+- `MaxLevel :: integer().`
+  - Default `[3]`
+
+**Example**
+
+```erlang
+{elvis_style, nesting_level, [3]}
+```
