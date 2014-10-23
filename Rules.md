@@ -17,7 +17,7 @@ In this document we present all the rules (implemented and not yet implemented) 
 - [State Record and Type](#state-record-and-type)
 - [No Spec With Records](#no-spec-with-records)
 
-## Implemented 
+## Style 
 
 ### Line Length
 
@@ -31,7 +31,7 @@ All lines should be no longer than `MaxLineLength`.
 **Example**
 
 ```erlang
-{elvis_style, line_length, [80]}
+{elvis_style, line_length, #{limit => 80}}
 ```
 
 ### No Tabs
@@ -45,7 +45,9 @@ There should be no lines that contains tabs instead of spaces.
 **Example**
 
 ```erlang
-{elvis_style, no_tabs, []}
+{elvis_style, no_tabs}
+%% or
+{elvis_style, no_tabs, #{}}
 ```
 
 ### Macro Names
@@ -59,7 +61,9 @@ Macro names should only contains upper-case alphanumeric characters.
 **Example**
 
 ```erlang
-{elvis_style, macro_names, []}
+{elvis_style, macro_names}
+%% or
+{elvis_style, macro_names, #{}}
 ```
 
 ### Macro Module Names
@@ -73,7 +77,9 @@ Macros should not be used in dynamic calls, either in the module positions (i.e.
 **Example**
 
 ```erlang
-{elvis_style, macro_module_names, []}
+{elvis_style, macro_module_names}
+%% or
+{elvis_style, macro_module_names, #{}}
 ```
 
 ### Operator Spaces
@@ -88,7 +94,7 @@ There should be a space in the position (e.g. `right` or `left`) of the operator
 **Example**
 
 ```erlang
-{elvis_style, operator_spaces, [{right, ","}, {right, "++"}, {left, "++"}]}
+{elvis_style, operator_spaces, #{rules => [{right, ","}, {right, "++"}, {left, "++"}]}}
 ```
 
 ### Nesting Level
@@ -98,12 +104,12 @@ There shouldn't be any nested expressions that exceed the limit specified in the
 **Options**
 
 - `MaxLevel :: integer().`
-  - Default `[3]`
+  - Default `3`
 
 **Example**
 
 ```erlang
-{elvis_style, nesting_level, [3]}
+{elvis_style, nesting_level, #{level => 3}}
 ```
 
 ### God Modules
@@ -113,12 +119,14 @@ There shouldn't be any modules that export a number of functions greater than th
 **Options**
 
 - `MaxExportedFuns :: integer().`
-  - Default `[25]`
+  - Default `25`
+- `IgnoreModules :: [atom()].`
+  - Default `[]`
 
 **Example**
 
 ```erlang
-{elvis_style, god_modules, [25]}
+{elvis_style, god_modules, #{limit => 25}}
 ```
 
 ### No If Expression
@@ -132,7 +140,9 @@ There shouldn't be any modules that export a number of functions greater than th
 **Example**
 
 ```erlang
-{elvis_style, no_if_expression, []}
+{elvis_style, no_if_expression}
+%% or
+{elvis_style, no_if_expression, #{}}
 ```
 
 ### Invalid Dynamic Calls
@@ -147,7 +157,7 @@ Avoid dynamic calls (i.e. `Module:f()`, `m:Function()` or `Module:Function()`) i
 **Example**
 
 ```erlang
-{elvis_style, invalid_dynamic_calls, [elvis]}
+{elvis_style, invalid_dynamic_calls, #{ignore => [elvis]}}
 ```
 
 ### Used Ignored Variable
@@ -161,7 +171,9 @@ Don't use a variable whose name indicates it is actually an ignore variable (i.e
 **Example**
 
 ```erlang
-{elvis_style, used_ignored_variable, []}
+{elvis_style, used_ignored_variable}
+%% or
+{elvis_style, used_ignored_variable, #{}}
 ```
 
 ### No Behavior Info
@@ -175,7 +187,9 @@ Don't use `behavior_info` attribute use `callback` instead.
 **Example**
 
 ```erlang
-{elvis_style, no_behavior_info, []}
+{elvis_style, no_behavior_info}
+%% or
+{elvis_style, no_behavior_info, #{}}
 ```
 
 ### Module Naming Convention
@@ -192,7 +206,7 @@ All modules should be named according to the regular expression provided. Module
 **Example**
 
 ```erlang
-{elvis_style, module_naming_convention, ["^([a-z][a-z0-9]*_?)*(_SUITE)?$", []]}
+{elvis_style, module_naming_convention, #{regex => "^([a-z][a-z0-9]*_?)*(_SUITE)?$", ignore => []}}
 ```
 
 ### State Record and Type
@@ -211,7 +225,9 @@ Every module that implements an OTP behavior in the following list should have a
 **Example**
 
 ```erlang
-{elvis_style, state_record_and_type, []}
+{elvis_style, state_record_and_type}
+%% or
+{elvis_style, state_record_and_type, #{}}
 ```
 
 ### No Spec With Records
@@ -234,5 +250,7 @@ Don't use record in `spec`s, use a type that maps to the record instead. For exa
 **Example**
 
 ```erlang
-{elvis_style, no_spec_with_records, []}
+{elvis_style, no_spec_with_records}
+%% or
+{elvis_style, no_spec_with_records, #{}}
 ```
