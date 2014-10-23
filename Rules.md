@@ -108,7 +108,7 @@ There shouldn't be any nested expressions that exceed the limit specified in the
 
 ### God Modules
 
-There shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
+There shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
 
 **Options**
 
@@ -123,7 +123,7 @@ There shouldn't be any modules that export a number of functions greater than th
 
 ### No If Expression
 
-If expression shouldn't be used anywhere.
+`if` expressions shouldn't be used.
 
 **Options**
 
@@ -137,16 +137,102 @@ If expression shouldn't be used anywhere.
 
 ### Invalid Dynamic Calls
 
+Avoid dynamic calls (i.e. `Module:f()`, `m:Function()` or `Module:Function()`) in modules where no `callback` attribute is defined.
+
+**Options**
+
+- `IgnoreModules :: [atom()].`
+  - Default `[]`
+
+**Example**
+
+```erlang
+{elvis_style, invalid_dynamic_calls, [elvis]}
+```
+
 ### Used Ignored Variable
+
+Don't use a variable whose name indicates it is actually an ignore variable (i.e. it start with an underscore `_Var`).
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, used_ignored_variable, []}
+```
 
 ### No Behavior Info
 
+Don't use `behavior_info` attribute use `callback` instead.
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, no_behavior_info, []}
+```
+
 ### Module Naming Convention
+
+All modules should be named according to the regular expression provided. Modules in the list of ignored modules can 
+
+**Options**
+
+- `Regex :: string()`.
+  - Default `"^([a-z][a-z0-9]*_?)*(_SUITE)?$"`.
+- `IgnoreModules :: [atom()]`.
+  - Default `[]`.
+
+**Example**
+
+```erlang
+{elvis_style, module_naming_convention, ["^([a-z][a-z0-9]*_?)*(_SUITE)?$", []]}
+```
 
 ### State Record and Type
 
+Every module that implements an OTP behavior in the following list should have a `state` record and a `state()` type:
+
+- `gen_server`
+- `gen_event`
+- `gen_fsm`
+- `supervisor_bridge`
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, state_record_and_type, []}
+```
+
 ### No Spec With Records
 
- 
+Don't use record in `spec`s, use a type that maps to the record instead. For example don't do:
 
+```erlang
+%% Don't
+-spec some_function(#rec{}) -> ok.
 
+%% Do
+-type rec() :: #rec{}.
+-spec some_function(rec()) -> ok.
+```
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, no_spec_with_records, []}
+```
