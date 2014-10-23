@@ -8,6 +8,14 @@ In this document we present all the rules (implemented and not yet implemented) 
 - [Macro Module Names](#macro-module-names)
 - [Operator Spaces](#operator-spaces)
 - [Nesting Level](#nesting-level)
+- [God Modules](#god-modules)
+- [No If Expression](#no-if-expression)
+- [Invalid Dynamic Calls](#invalid-dynamic-calls)
+- [Used Ignored Variable](#used-ignored-variable)
+- [No Behavior Info](#no-behavior-info)
+- [Module Naming Convention](#module-naming-convention)
+- [State Record and Type](#state-record-and-type)
+- [No Spec With Records](#no-spec-with-records)
 
 ## Implemented 
 
@@ -100,7 +108,7 @@ There shouldn't be any nested expressions that exceed the limit specified in the
 
 ### God Modules
 
-There shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
+There shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
 
 **Options**
 
@@ -113,7 +121,7 @@ There shouldn't be any modules that export a number of functions greater than th
 {elvis_style, god_modules, [25]}
 ```
 
-### No if expression
+### No If Expression
 
 If expression shouldn't be used anywhere.
 
@@ -126,3 +134,19 @@ If expression shouldn't be used anywhere.
 ```erlang
 {elvis_style, no_if_expression, []}
 ```
+
+### Invalid Dynamic Calls
+
+### Used Ignored Variable
+
+### No Behavior Info
+
+### Module Naming Convention
+
+### State Record and Type
+
+### No Spec With Records
+
+ 
+
+
