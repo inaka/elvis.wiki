@@ -2,7 +2,7 @@
  
 In this document we present all the rules (implemented and not yet implemented) supported by `elvis`, along with the available configuration options for each one.
 
-- [Line Length](#line-lenght)
+- [Line Length](#line-length)
 - [No Tabs](#no-tabs)
 - [Macro Names](#macro-names)
 - [Macro Module Names](#macro-module-names)
