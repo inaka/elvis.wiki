@@ -97,3 +97,32 @@ There shouldn't be any nested expressions that exceed the limit specified in the
 ```erlang
 {elvis_style, nesting_level, [3]}
 ```
+
+### God Modules
+
+There shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
+
+**Options**
+
+- `MaxExportedFuns :: integer().`
+  - Default `[25]`
+
+**Example**
+
+```erlang
+{elvis_style, god_modules, [25]}
+```
+
+### No if expression
+
+If expression shouldn't be used anywhere.
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, no_if_expression, []}
+```
