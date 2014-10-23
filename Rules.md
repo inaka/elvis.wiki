@@ -1,6 +1,6 @@
 # Rules
  
-In this document we present all the rules (implemented and not yet implemented) supported by `elvis`, along with the available configuration options for each one.
+In this document we present all the rules supported by `elvis`, along with the available configuration options for each one.
 
 - [Line Length](#line-length)
 - [No Tabs](#no-tabs)
