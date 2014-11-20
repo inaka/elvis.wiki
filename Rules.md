@@ -162,7 +162,7 @@ Avoid dynamic calls (i.e. `Module:f()`, `m:Function()` or `Module:Function()`) i
 
 ### Used Ignored Variable
 
-Don't use a variable whose name indicates it is actually an ignore variable (i.e. it start with an underscore `_Var`).
+Don't use a variable whose name indicates it is actually an ignored variable (i.e. it starts with an underscore `_Var`).
 
 **Options**
 
