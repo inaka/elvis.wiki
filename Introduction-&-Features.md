@@ -1,8 +1,8 @@
 # Introduction
 
-Elvis is a code style checker that can be used to enforce common guidelines in your Erlang project hosted on GitHub by detecting where these are not being met. 
+Elvis is a code style checker that can be used to enforce common guidelines in your Erlang project hosted on GitHub by detecting where these are not being met. Once Elvis is activated for your repository then every time a pull request is created or updated, rules will be run and Elvis will add comments on those lines that break any single one of these rules. 
 
-When Elvis is activated for your GitHub repository, every time a pull request is created or updated, all rules that have been configured will be run and Elvis will add comments on those lines that break any single one of this rules. One of the advantages of enabling this verification for your project is that by automating part of the reviewing process, only the most important aspects are left to the reviewer. Only those lines that have been modified in the pull request are considered which allows to use Elvis as part of an incremental improvement of your code base.
+One of the advantages of enabling this verification for your project is that by automating part of the reviewing process, only the most important details are left to the reviewer. Since only those lines that have been modified in the pull request are considered when adding comments, it is possible to use Elvis as part of an incremental improvement of your code base.
 
 ### Available Rules
 
