@@ -1,7 +1,19 @@
-# Introduction and features
+# Introduction
 
-Elvis is a code style checker that can be used to enforce common guidelines in your Erlang project by detecting where these are not being met. 
+Elvis is a code style checker that can be used to enforce common guidelines in your Erlang project hosted on GitHub by detecting where these are not being met. 
 
-## Customisation
+When Elvis is activated for your GitHub repository, every time a pull request is created or updated, all rules that have been configured will be run and Elvis will add comments on those lines that break any single one of this rules. One of the advantages of enabling this verification for your project is that by automating part of the reviewing process, only the most important aspects are left to the reviewer. Only those lines that have been modified in the pull request are considered which allows to use Elvis as part of an incremental improvement of your code base.
 
-The set of detection rules that are run through the source code can be selected by specifying a configuration file in your project. Additionally some of these rules accept one or more configuration values that allow for a lot of flexibility.
+### Available Rules
+
+The following list is an example of only some of the rules that have been already implemented for Elvis:
+
+- **Nesting Level**: there shouldn't be any nested expressions that exceed the limit specified in the configuration.
+- **God Modules**: there shouldn't be any modules that export a number of functions greater than the limit specified in the configuration.
+- **Used Ignored Variable**: don't use a variable whose name indicates it is actually an ignored variable (i.e. it starts with an underscore `_Var`).
+
+Many more rules are available, a complete list can be found in the Elvis GitHub repository's wiki. 
+
+### Customisation
+
+The set of rules that are run can be selected by specifying a configuration file in your project named `elvis.config`. In turn, some of these rules accept one or more configuration values that allow for a lot of flexibility when applying them.
