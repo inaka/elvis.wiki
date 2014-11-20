@@ -2,7 +2,7 @@ Elvis is a code style checker that can be used to enforce common guidelines in y
 
 One of the advantages of enabling this verification for your project is that by automating part of the reviewing process, only the most important details are left to the reviewer. Since only those lines that have been modified in the pull request are considered when adding comments, it is possible to use Elvis as part of an incremental improvement of your code base.
 
-### Available Rules
+### Rules
 
 The following list is an example of only some of the rules that have been already implemented for Elvis:
 
