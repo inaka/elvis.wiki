@@ -68,7 +68,7 @@ Macro names should only contains upper-case alphanumeric characters.
 
 ### Macro Module Names
 
-Macros should not be used in dynamic calls, either in the module positions (i.e. `?MODULE:function_name()`) or the function position (i.e. `module_name:?FUNCTION()`).
+Macros should not be used in dynamic calls, either in the module position (i.e. `?SOME_MACRO:function_name()`) or the function position (i.e. `module_name:?FUNCTION()`). An exception is the usage of the `?MODULE` macro in the module position.
 
 **Options**
 
