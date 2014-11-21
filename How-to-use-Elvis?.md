@@ -24,4 +24,4 @@ For organisation repositories a *Services* team will be created and the *elvisci
  [website]: http://elvis.inakalabs.com/
  [webhook]: https://help.github.com/articles/creating-webhooks/
  [gh-repo]: https://github.com/inaka/elvis/
- [screenshot]: https://s3.amazonaws.com/uploads.hipchat.com/15025/880289/ltcQf3ZfaSK4g0k/Screen%20Shot%202014-11-21%20at%201.07.39%20PM.png
+ [screenshot]: https://s3.amazonaws.com/uploads.hipchat.com/15025/880289/g4MBVwzqhWTig21/Screen%20Shot%202014-11-21%20at%203.29.33%20PM.png
