@@ -7,7 +7,7 @@ Adding Elvis to check your repository is extremely simple, just follow these ste
 
 This will make Elvis monitor the contents of every pull request on those repositories, adding comments to those lines that break any of the rules that are configured for them. This is what an elvis comment looks like:
 
-![screenshot here](bla)
+![elvis comments][screenshot]
 
 Elvis is free of charge for *public* repositories, while using it on *private* repositories involves a small anual fee. For more details on pricing information please visit the [website][website].     
 
@@ -24,3 +24,4 @@ For organisation repositories a *Services* team will be created and the *elvisci
  [website]: http://elvis.inakalabs.com/
  [webhook]: https://help.github.com/articles/creating-webhooks/
  [gh-repo]: https://github.com/inaka/elvis/
+ [screenshot]: https://s3.amazonaws.com/uploads.hipchat.com/15025/880289/ltcQf3ZfaSK4g0k/Screen%20Shot%202014-11-21%20at%201.07.39%20PM.png
