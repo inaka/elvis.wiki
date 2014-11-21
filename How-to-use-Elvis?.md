@@ -1,9 +1,13 @@
-Adding Elvis to your repository is extremely simple, just follow these steps:
+Adding Elvis to check your repository is extremely simple, just follow these steps:
 
 1. Visit the Elvis website [here][website]. 
 2. Login with your GitHub account.
 3. For each repository you want checked by Elvis, press the button that activates the service.
 4. Done.
+
+This will make Elvis monitor the contents of every pull request on those repositories, adding comments to those lines that break any of the rules that are configured for them. This is what an elvis comment looks like:
+
+![screenshot here](bla)
 
 Elvis is free of charge for *public* repositories, while using it on *private* repositories involves a small anual fee. For more details on pricing information please visit the [website][website].     
 
