@@ -3,6 +3,7 @@ The following rules are the ones that the current version of Elvis's webhook at 
 
 - [Line Length](Rules#line-length)
 - [No Tabs](Rules#no-tabs)
+- [No Trailing Whitespace](Rules#no-trailing-whitespace)
 - [Macro Names](Rules#macro-names)
 - [Macro Module Names](Rules#macro-module-names)
 - [Operator Spaces](Rules#operator-spaces)
