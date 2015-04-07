@@ -4,6 +4,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 
 - [Line Length](#line-length)
 - [No Tabs](#no-tabs)
+- [No Trailing Whitespace](#no-trailing-whitespace)
 - [Macro Names](#macro-names)
 - [Macro Module Names](#macro-module-names)
 - [Operator Spaces](#operator-spaces)
@@ -48,6 +49,25 @@ There should be no lines that contains tabs instead of spaces.
 {elvis_style, no_tabs}
 %% or
 {elvis_style, no_tabs, #{}}
+```
+
+### No Trailing Whitespace
+
+There should be no lines that end with whitespace characters.
+
+**Options**
+
+- `IgnoreEmptyLines :: boolean().`
+  - Default `false`
+
+**Example**
+
+```erlang
+{elvis_style, no_trailing_whitespace, #{ignore_empty_lines => true}}
+%% or
+{elvis_style, no_trailing_whitespace, #{ignore_empty_lines => false}}
+%% or (equivalently to 'false')
+{elvis_style, no_trailing_whitespace}
 ```
 
 ### Macro Names
