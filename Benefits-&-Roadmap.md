@@ -8,9 +8,9 @@
 
 ## Roadmap
 
+- Add support for user defined rules when checking pull requests [**DONE**].
+- Extend functionality to include other tools like [dialyzer][dialyzer] and [xref][xref] [**DONE** see [gadget](http://gadget.inakalabs.com/)].
 - Implement more rules that enforce additional Erlang guidelines.
-- Add support for user defined rules when checking pull requests.
-- Extend functionality to include other tools like [dialyzer][dialyzer] and [xref][xref].
 
  [dialyzer]: http://www.erlang.org/doc/man/dialyzer.html
  [xref]: http://www.erlang.org/doc/man/xref.html
