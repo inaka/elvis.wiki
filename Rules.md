@@ -17,6 +17,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [Module Naming Convention](#module-naming-convention)
 - [State Record and Type](#state-record-and-type)
 - [No Spec With Records](#no-spec-with-records)
+- [DRY: Don't Repeat Youself](#dry)
 
 ## Style 
 
@@ -273,4 +274,23 @@ Don't use record in `spec`s, use a type that maps to the record instead. For exa
 {elvis_style, no_spec_with_records}
 %% or
 {elvis_style, no_spec_with_records, #{}}
+```
+
+### DRY
+
+The *Don't Repeat Yourself* ([DRY](http://en.wikipedia.org/wiki/Don't_repeat_yourself)) rule checks if there is repeated code within a module. A piece of code is considered repeated or duplicated when it has the same structure. 
+
+The `min_complexity` option determines the level of complexity a structure should have in order to be considered as repeated. For example, a simple list concatenation of two variables (i.e. `X ++ Y`) is a fairly simple expression that could be used any number of times within a module, but it wouldn't be correct to report it as repeated code. Only more complex expressions like an entire `case` structure would qualify as repeated code when all its clauses have the exact same code.
+
+**Options**
+
+- `MinComplexity :: non_neg_integer()`.
+  - Default `5`.
+
+**Example**
+
+```erlang
+{elvis_style, dont_repeat_yourself}
+%% or
+{elvis_style, dont_repeat_yourself, #{min_complexity => 10}}
 ```
