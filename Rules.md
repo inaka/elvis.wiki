@@ -6,10 +6,10 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Tabs](#no-tabs)
 - [No Trailing Whitespace](#no-trailing-whitespace)
 - [Macro Names](#macro-names)
-- [Macro Module Names](#macro-module-names)
+- [Macro Module Names](#macro-module-names)
 - [Operator Spaces](#operator-spaces)
 - [Nesting Level](#nesting-level)
-- [God Modules](#god-modules)
+- [God Modules](#god-modules)
 - [No If Expression](#no-if-expression)
 - [Invalid Dynamic Calls](#invalid-dynamic-calls)
 - [Used Ignored Variable](#used-ignored-variable)
