@@ -6,10 +6,10 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Tabs](#no-tabs)
 - [No Trailing Whitespace](#no-trailing-whitespace)
 - [Macro Names](#macro-names)
-- [Macro Module Names](#macro-module-names)
+- [Macro Module Names](#macro-module-names)
 - [Operator Spaces](#operator-spaces)
 - [Nesting Level](#nesting-level)
-- [God Modules](#god-modules)
+- [God Modules](#god-modules)
 - [No If Expression](#no-if-expression)
 - [Invalid Dynamic Calls](#invalid-dynamic-calls)
 - [Used Ignored Variable](#used-ignored-variable)
@@ -278,9 +278,11 @@ Don't use record in `spec`s, use a type that maps to the record instead. For exa
 
 ### DRY
 
-The *Don't Repeat Yourself* ([DRY](http://en.wikipedia.org/wiki/Don't_repeat_yourself)) rule checks if there is repeated code within a module. A piece of code is considered repeated or duplicated when it has the same structure. 
+The *Don't Repeat Yourself* ([DRY](http://en.wikipedia.org/wiki/Don't_repeat_yourself)) rule checks if there is repeated code within a module. A piece of code is considered repeated or duplicated when its structure can be found in at least another piece of code in the same module. 
 
-The `min_complexity` option determines the level of complexity a structure should have in order to be considered as repeated. For example, a simple list concatenation of two variables (i.e. `X ++ Y`) is a fairly simple expression that could be used any number of times within a module, but it wouldn't be correct to report it as repeated code. Only more complex expressions like an entire `case` structure would qualify as repeated code when all its clauses have the exact same code.
+The `min_complexity` option determines the level of complexity a structure should have in order to be considered as repeated. For example, a simple list concatenation of two variables (i.e. `X ++ Y`) is a fairly simple expression that could be used any number of times within a module, but it wouldn't be correct to report it as repeated code. Only more complex expressions like an entire `case` structure would qualify as repeated code when all its clauses have the exact same code. 
+
+It's possible to tune the `min_complexity` parameter to what you consider correct by performing a trial and error process of setting a value and checking what `elvis` reports and repeat.
 
 **Options**
 
