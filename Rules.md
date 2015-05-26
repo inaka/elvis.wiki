@@ -75,7 +75,7 @@ There should be no lines that end with whitespace characters.
 
 ### Macro Names
 
-Macro names should only contains upper-case alphanumeric characters.
+Macro names should only contain upper-case alphanumeric characters.
 
 **Options**
 
