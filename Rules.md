@@ -389,7 +389,7 @@ Use an specific protocol for deps.
 {elvis_project, protocol_for_deps_rebar, #{regex => "https://.*", ignore => [some_module]}}
 ```
 
-### old_configuration_format
+### Old configuration format
 
 Check the `elvis.config` doesn't have an old file format.
 
