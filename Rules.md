@@ -23,10 +23,10 @@ In this document we present all the rules supported by `elvis`, along with the a
 
 ## Protect
 
-- [No deps master erlang mk](#no-deps-master-erlang-mk)
+- [No deps master erlang.mk](#no-deps-master-erlang-mk)
 - [No deps master rebar](#no-deps-master-rebar)
-- [Protocol for deps erlang mk](#protocol-for-deps-erlang-mk)
-- [Git for deps erlang mk](#git-for-deps-erlang-mk)
+- [Protocol for deps erlang.mk](#protocol-for-deps-erlang-mk)
+- [Git for deps erlang.mk](#git-for-deps-erlang-mk)
 - [Git for deps rebar](#git-for-deps-rebar)
 - [Old configuration format](#old-configuration-format)
 
