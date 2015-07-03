@@ -2,6 +2,8 @@
  
 In this document we present all the rules supported by `elvis`, along with the available configuration options for each one.
 
+## Style 
+
 - [Line Length](#line-length)
 - [No Tabs](#no-tabs)
 - [No Trailing Whitespace](#no-trailing-whitespace)
@@ -19,7 +21,14 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
 
-## Style 
+## Protect
+
+- [No deps master erlang mk](#no-deps-master-erlang-mk)
+- [No deps master rebar](#no-deps-master-rebar)
+- [Protocol for deps erlang mk](#protocol-for-deps-erlang-mk)
+- [Git for deps erlang mk](#git-for-deps-erlang-mk)
+- [Git for deps rebar](#git-for-deps-rebar)
+- [Old configuration format](#old-configuration-format)
 
 ### Line Length
 
@@ -308,4 +317,84 @@ It's possible to tune the `min_complexity` parameter to what you consider correc
 {elvis_style, dont_repeat_yourself}
 %% or
 {elvis_style, dont_repeat_yourself, #{min_complexity => 10}}
+```
+
+### No deps master erlang.mk
+
+Don't use `master` tag use specific tags or commits instead.
+
+**Options**
+
+- `Ignore :: list()`.
+  - Default `[]`.
+
+**Example**
+
+```erlang
+{elvis_project, no_deps_master_erlang_mk, #{ignore => []}}
+```
+
+### No deps master rebar
+
+Don't use `master` tag use specific tags or commits instead.
+
+**Options**
+
+- `Ignore :: list()`.
+  - Default `[]`.
+
+**Example**
+
+```erlang
+{elvis_project, no_deps_master_rebar, #{ignore => []}}
+```
+
+### Protocol for deps erlang.mk
+
+Use an specific protocol for deps.
+
+**Old version**
+- this rule replaces the deprecated `git_for_deps_erlang_mk`.
+
+**Options**
+
+- `Regex :: string()`.
+  - Default `https://.*`.
+
+**Example**
+
+```erlang
+{elvis_project, protocol_for_deps_erlang_mk, #{regex => "https://.*"}}
+```
+
+### Protocol for deps rebar
+
+Use an specific protocol for deps.
+
+**Old version**
+- this rule replaces the deprecated `git_for_deps_rebar`.
+
+**Options**
+
+- `Regex :: string()`.
+  - Default `https://.*`.
+
+**Example**
+
+```erlang
+{elvis_project, protocol_for_deps_rebar, #{regex => "https://.*"}}
+```
+
+### old_configuration_format
+
+Check the `elvis.config` doesn't have an old file format.
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_project, old_configuration_format}
 ```
