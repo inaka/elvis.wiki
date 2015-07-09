@@ -21,7 +21,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
 
-## Protect
+## Project
 
 - [No deps master erlang.mk](#no-deps-master-erlangmk)
 - [No deps master rebar](#no-deps-master-rebar)
