@@ -328,7 +328,7 @@ Specifies an upper bound on module file **line** length. Module exceptions shoul
 - `MaxLength :: non_neg_integer()`.
   - Default `500`.
 - `Ignore :: [module()]`.
-  - Default: `[]`.
+  - Default `[]`.
 
 **Example**
 
