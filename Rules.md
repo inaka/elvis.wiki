@@ -20,6 +20,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [State Record and Type](#state-record-and-type)
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
+- [Max Module Line Length](#max-module-length)
 
 ## Project
 
@@ -316,6 +317,25 @@ It's possible to tune the `min_complexity` parameter to what you consider correc
 {elvis_style, dont_repeat_yourself}
 %% or
 {elvis_style, dont_repeat_yourself, #{min_complexity => 10}}
+```
+
+### Max Module Length
+
+Specifies an upper bound on module file **line** length. Module exceptions should be allowed.
+
+**Options**
+
+- `MaxLength :: non_neg_integer()`.
+  - Default `500`.
+- `Ignore :: [module()]`.
+  - Default: `[]`.
+
+**Example**
+
+```erlang
+{elvis_style, max_module_length}
+%% or
+{elvis_style, max_module_length, #{max_length => 1000, ignore => [my_module]}}
 ```
 
 ### No deps master erlang.mk
