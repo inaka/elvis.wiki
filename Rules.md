@@ -342,6 +342,27 @@ Specifies an upper bound on module file **line** length. It is possible to add e
 {elvis_style, max_module_length, #{max_length => 1000, ignore => [my_module], count_comments => true, count_whitespace => false}}.
 ```
 
+### Max Function Length
+
+Specifies an upper bound on function **line** length. Lines that are comments and/or whitespace can be included or excluded from the line count.
+
+**Options**
+
+- `MaxLength :: non_neg_integer()`.
+  - Default `30`.
+- `CountComments` :: boolean()`
+  - Default `false`
+- `CountWhitespace` :: boolean()`
+  - Default `false`
+
+**Example**
+
+```erlang
+{elvis_style, max_function_length}
+%% or
+{elvis_style, max_function_length, #{max_length => 50, count_comments => true, count_whitespace => false}}.
+```
+
 ### No deps master erlang.mk
 
 Don't use `master` tag use specific tags or commits instead.
