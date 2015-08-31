@@ -21,6 +21,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
 - [Max Module Line Length](#max-module-length)
+- [Max Function Line Length](#max-function-length)
 
 ## Project
 
