@@ -330,9 +330,9 @@ Specifies an upper bound on module file **line** length. It is possible to add e
   - Default `500`.
 - `Ignore :: [module()]`.
   - Default `[]`.
-- `CountComments` :: boolean()`
+- `CountComments :: boolean()`
   - Default `false`
-- `CountWhitespace` :: boolean()`
+- `CountWhitespace :: boolean()`
   - Default `false`
 
 **Example**
@@ -351,9 +351,9 @@ Specifies an upper bound on function **line** length. Lines that are comments an
 
 - `MaxLength :: non_neg_integer()`.
   - Default `30`.
-- `CountComments` :: boolean()`
+- `CountComments :: boolean()`
   - Default `false`
-- `CountWhitespace` :: boolean()`
+- `CountWhitespace :: boolean()`
   - Default `false`
 
 **Example**
