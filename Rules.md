@@ -329,13 +329,17 @@ Specifies an upper bound on module file **line** length. Module exceptions shoul
   - Default `500`.
 - `Ignore :: [module()]`.
   - Default `[]`.
+- `CountComments` :: boolean()`
+  - Default `false`
+- `CountWhitespace` :: boolean()`
+  - Default `false`
 
 **Example**
 
 ```erlang
 {elvis_style, max_module_length}
 %% or
-{elvis_style, max_module_length, #{max_length => 1000, ignore => [my_module]}}
+{elvis_style, max_module_length, #{max_length => 1000, ignore => [my_module], count_comments => true, count_whitespace => false}}.
 ```
 
 ### No deps master erlang.mk
