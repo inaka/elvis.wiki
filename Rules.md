@@ -321,7 +321,7 @@ It's possible to tune the `min_complexity` parameter to what you consider correc
 
 ### Max Module Length
 
-Specifies an upper bound on module file **line** length. Module exceptions should be allowed.
+Specifies an upper bound on module file **line** length. It is possible to add exceptions for specific modules by adding them to the `ignore` list. Lines that are comments and/or whitespace can be included or excluded from the line count.
 
 **Options**
 
