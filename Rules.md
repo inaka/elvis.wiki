@@ -254,7 +254,7 @@ All modules should be named according to the regular expression provided. Module
 {elvis_style, module_naming_convention, ["^([a-z][a-z0-9]*_?)*(_SUITE)?$", []]}}
 ```
 
-### Module Naming Convention
+### Function Naming Convention
 
 All functions should be named according to the regular expression provided.
 
