@@ -17,6 +17,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [Used Ignored Variable](#used-ignored-variable)
 - [No Behavior Info](#no-behavior-info)
 - [Module Naming Convention](#module-naming-convention)
+- [Function Naming Convention](#function-naming-convention)
 - [State Record and Type](#state-record-and-type)
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
@@ -251,6 +252,21 @@ All modules should be named according to the regular expression provided. Module
 {elvis_style, module_naming_convention, #{regex => "^([a-z][a-z0-9]*_?)*(_SUITE)?$", ignore => []}}
 %% Old format
 {elvis_style, module_naming_convention, ["^([a-z][a-z0-9]*_?)*(_SUITE)?$", []]}}
+```
+
+### Module Naming Convention
+
+All functions should be named according to the regular expression provided.
+
+**Options**
+
+- `Regex :: string()`.
+  - Default `"^([a-z][a-z0-9]*_?)*(_SUITE)?$"`.
+
+**Example**
+
+```erlang
+{elvis_style, function_naming_convention, #{regex => "^([a-z]*_?)*(_SUITE)?$"}}
 ```
 
 ### State Record and Type
