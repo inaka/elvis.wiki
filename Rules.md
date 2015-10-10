@@ -23,6 +23,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [DRY: Don't Repeat Youself](#dry)
 - [Max Module Line Length](#max-module-length)
 - [Max Function Line Length](#max-function-length)
+- [No debug call](#no-debug-call)
 
 ## Project
 
@@ -378,6 +379,26 @@ Specifies an upper bound on function **line** length. Lines that are comments an
 {elvis_style, max_function_length}
 %% or
 {elvis_style, max_function_length, #{max_length => 50, count_comments => true, count_whitespace => false}}.
+```
+
+### No debug call
+
+Don't leave debugging function calls such as `io:format` or `ct:pal` in your source code.
+
+**Options**
+
+- `ignore :: [module()]`.
+  - Default `[]`.
+- `debug_functions :: [{module(), atom(), non_neg_integer()} | {module(), atom()}]`.
+   - Default `[{ct, pal}, {io, format, 1}, {io, format, 2}]`.
+
+**Examples**
+
+```erlang
+{elvis_style, no_debug_call}
+%% or
+{elvis_style, no_debug_call, #{ignore => [elvis],
+                               debug_functions => [{ct, pal}, {io, format, 2}]}}.
 ```
 
 ### No deps master erlang.mk
