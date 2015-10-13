@@ -13,6 +13,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [Nesting Level](#nesting-level)
 - [God Modules](#god-modules)
 - [No If Expression](#no-if-expression)
+- [No Nested try...catch Blocks](#no-nested-trycatch-blocks)
 - [Invalid Dynamic Calls](#invalid-dynamic-calls)
 - [Used Ignored Variable](#used-ignored-variable)
 - [No Behavior Info](#no-behavior-info)
@@ -185,6 +186,22 @@ There shouldn't be any modules that export a number of functions greater than th
 {elvis_style, no_if_expression}
 %% or
 {elvis_style, no_if_expression, #{}}
+```
+
+### No Nested try...catch Blocks
+
+`try...catch` expressions shouldn't be nested. In the case there is a piece of code that can raise many possible exceptions, there should be only one `try...catch` block with guards for the different exceptions, or those exceptions should be handled somewhere else.
+
+**Options**
+
+- None.
+
+**Example**
+
+```erlang
+{elvis_style, no_nested_try_catch}
+%% or
+{elvis_style, no_nested_try_catch, #{}}
 ```
 
 ### Invalid Dynamic Calls
