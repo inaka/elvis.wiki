@@ -14,5 +14,7 @@ The following rules are the ones that the current version of Elvis's webhook at 
 - [Used Ignored Variable](Rules#used-ignored-variable)
 - [No Behavior Info](Rules#no-behavior-info)
 - [Module Naming Convention](Rules#module-naming-convention)
+- [Function Naming Convention](Rules#function-naming-convention)
 - [State Record and Type](Rules#state-record-and-type)
 - [No Spec With Records](Rules#no-spec-with-records)
+- [Don't Repeat Yourself](Rules#dry)
