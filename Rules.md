@@ -19,6 +19,7 @@ In this document we present all the rules supported by `elvis`, along with the a
 - [No Behavior Info](#no-behavior-info)
 - [Module Naming Convention](#module-naming-convention)
 - [Function Naming Convention](#function-naming-convention)
+- [Variable Naming Convention](#variable-naming-convention)
 - [State Record and Type](#state-record-and-type)
 - [No Spec With Records](#no-spec-with-records)
 - [DRY: Don't Repeat Youself](#dry)
@@ -285,6 +286,21 @@ All functions should be named according to the regular expression provided.
 
 ```erlang
 {elvis_style, function_naming_convention, #{regex => "^([a-z]*_?)*(_SUITE)?$"}}
+```
+
+### Variable Naming Convention
+
+All variables should be named according to the regular expression provided.
+
+**Options**
+
+- `Regex :: string()`.
+  - Default `"^([A-Z][0-9a-zA-Z]*)$"`.
+
+**Example**
+
+```erlang
+{elvis_style, variable_naming_convention, #{regex => "^([A-Z][0-9a-zA-Z]*)$"}}
 ```
 
 ### State Record and Type
