@@ -18,3 +18,4 @@ The following rules are the ones that the current version of Elvis's webhook at 
 - [State Record and Type](Rules#state-record-and-type)
 - [No Spec With Records](Rules#no-spec-with-records)
 - [Don't Repeat Yourself](Rules#dry)
+- [No debug call](Rules#no-debug-call)
