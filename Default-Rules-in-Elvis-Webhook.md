@@ -1,7 +1,7 @@
 The following rules are the ones that the current version of Elvis's webhook at [elvis.inakalabs.com](http://elvis.inakalabs.com) applies:
 
 
-- [Line Length](Rules#line-length)
+- [Line Length](inaka/elvis_core/wiki/Rules#line-length)
 - [No Tabs](Rules#no-tabs)
 - [No Trailing Whitespace](Rules#no-trailing-whitespace)
 - [Macro Names](Rules#macro-names)
