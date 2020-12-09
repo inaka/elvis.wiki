@@ -1,1 +1,1 @@
-This wiki page has moved [here](https://github.com/inaka/elvis_core/wiki/Rules).
+This content is no longer applicable.
